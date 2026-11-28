@@ -1445,16 +1445,16 @@ BEGIN:VEVENT
 SUMMARY:LSU vs Villanova
 DTSTART;TZID=America/Los_Angeles:20261127T133000
 DTEND;TZID=America/Los_Angeles:20261127T154500
-DTSTAMP:20261019T235708Z
+DTSTAMP:20261128T201839Z
 UID:b7e94deae9037f2dfc2e601c@wbb.asiacook4-stack.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Network: TBA — not yet announced\n\nStreaming: Streaming acc
  ess not confirmed\; see official schedule. Your ESPN Unlimited and Peacock
   subscriptions do not cover every network.\n\nTipoff (Pacific): Fri Nov 27
  \, 2026 01:30 PM PST\n\nEnd time is an estimate (2h 15m).\n\nWatch URL TBA
   — no official streaming link has been published.\n\nOfficial schedule: 
  https://lsusports.net/sports/wbball/schedule/\n\nFort Myers Tip-Off
-LAST-MODIFIED:20261019T235708Z
+LAST-MODIFIED:20261128T201839Z
 LOCATION:Fort Myers\, Fla. (Suncoast Credit Union Arena)
 TRANSP:TRANSPARENT
 URL:https://lsusports.net/sports/wbball/schedule/
@@ -1501,9 +1501,9 @@ BEGIN:VEVENT
 SUMMARY:UConn vs Duke
 DTSTART;TZID=America/Los_Angeles:20261128T160000
 DTEND;TZID=America/Los_Angeles:20261128T181500
-DTSTAMP:20261124T100457Z
+DTSTAMP:20261128T201839Z
 UID:beaaa44e8386c4b087b317cc@wbb.asiacook4-stack.github.io
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Network: FOX\n\nStreaming: FOX Sports / FOX One or a qualifyin
  g TV provider — additional access required\; verify channel availability
  .\n\nTipoff (Pacific): Sat Nov 28\, 2026 04:00 PM PST\n\nEnd time is an es
@@ -1513,7 +1513,7 @@ DESCRIPTION:Network: FOX\n\nStreaming: FOX Sports / FOX One or a qualifyin
  ate login\n\nOfficial schedule: https://uconnhuskies.com/sports/womens-bas
  ketball/schedule/\n\nOfficial schedule: https://goduke.com/sports/womens-b
  asketball/schedule
-LAST-MODIFIED:20261124T100457Z
+LAST-MODIFIED:20261128T201839Z
 LOCATION:Boston\, Mass.
 TRANSP:TRANSPARENT
 URL:https://www.fox.com/detail/event/EVT-641289e3cf3398ed9046aa40ff34c9e6/

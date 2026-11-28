@@ -120,7 +120,7 @@
         }
       ],
       "exhibition": false,
-      "status": "SCHEDULED",
+      "status": "PREGAME",
       "venue": "N",
       "note": "",
       "sources": [
@@ -129,8 +129,8 @@
       ],
       "coverage": "Full team schedule",
       "uid": "beaaa44e8386c4b087b317cc@wbb.asiacook4-stack.github.io",
-      "sequence": 1,
-      "modified": "2026-11-24T10:04:57.365410+00:00"
+      "sequence": 2,
+      "modified": "2026-11-28T20:18:39.650147+00:00"
     },
     "02602fb5f0890dee973ce571@wbb.asiacook4-stack.github.io": {
       "source_ids": [
@@ -3575,7 +3575,7 @@
       "network": "",
       "watch": [],
       "exhibition": false,
-      "status": "as_scheduled",
+      "status": "completed",
       "venue": "neutral",
       "note": "Fort Myers Tip-Off",
       "sources": [
@@ -3583,8 +3583,8 @@
       ],
       "coverage": "Full team schedule",
       "uid": "b7e94deae9037f2dfc2e601c@wbb.asiacook4-stack.github.io",
-      "sequence": 0,
-      "modified": "2026-10-19T23:57:08.631912+00:00"
+      "sequence": 1,
+      "modified": "2026-11-28T20:18:39.650147+00:00"
     },
     "2c9c140c4902ad89b92dfa1c@wbb.asiacook4-stack.github.io": {
       "source_ids": [
@@ -7921,35 +7921,30 @@
       "sequence": 2,
       "modified": "2026-11-16T09:08:45.046215+00:00"
     },
-    "4b96190600bdc462ad06e48f@wbb.asiacook4-stack.github.io": {
+    "e1a44de6bcda028f2e7d8394@wbb.asiacook4-stack.github.io": {
       "source_ids": [
-        "UConn:25767"
+        "South Carolina:Albany-home"
       ],
       "teams": [
-        "UConn",
-        "Army"
+        "South Carolina",
+        "Albany"
       ],
-      "date": "2026-10-25",
-      "start": "2026-10-25T20:00:00+00:00",
-      "location": "Storrs, Conn.",
-      "network": "The Wax/UConn+",
-      "watch": [
-        {
-          "label": "The Wax/UConn+",
-          "url": "https://uconnhuskies.com/showcase?Live=7463"
-        }
-      ],
-      "exhibition": true,
-      "status": "GAMECOMPLETE",
-      "venue": "H",
+      "date": "2026-12-16",
+      "start": "2026-12-17T00:00:00+00:00",
+      "location": "Columbia, SC",
+      "network": "SEC Network+",
+      "watch": [],
+      "exhibition": false,
+      "status": "",
+      "venue": "",
       "note": "",
       "sources": [
-        "https://uconnhuskies.com/sports/womens-basketball/schedule/"
+        "https://gamecocksonline.com/sports/wbball/schedule/"
       ],
       "coverage": "Full team schedule",
-      "uid": "4b96190600bdc462ad06e48f@wbb.asiacook4-stack.github.io",
-      "sequence": 3,
-      "modified": "2026-10-26T19:09:03.910774+00:00"
+      "uid": "e1a44de6bcda028f2e7d8394@wbb.asiacook4-stack.github.io",
+      "sequence": 0,
+      "modified": "2026-10-19T23:57:08.631912+00:00"
     },
     "6d1c826f4c47a333e29c47c3@wbb.asiacook4-stack.github.io": {
       "source_ids": [
@@ -7980,31 +7975,6 @@
       "uid": "6d1c826f4c47a333e29c47c3@wbb.asiacook4-stack.github.io",
       "sequence": 1,
       "modified": "2026-10-22T01:03:42.762423+00:00"
-    },
-    "e1a44de6bcda028f2e7d8394@wbb.asiacook4-stack.github.io": {
-      "source_ids": [
-        "South Carolina:Albany-home"
-      ],
-      "teams": [
-        "South Carolina",
-        "Albany"
-      ],
-      "date": "2026-12-16",
-      "start": "2026-12-17T00:00:00+00:00",
-      "location": "Columbia, SC",
-      "network": "SEC Network+",
-      "watch": [],
-      "exhibition": false,
-      "status": "",
-      "venue": "",
-      "note": "",
-      "sources": [
-        "https://gamecocksonline.com/sports/wbball/schedule/"
-      ],
-      "coverage": "Full team schedule",
-      "uid": "e1a44de6bcda028f2e7d8394@wbb.asiacook4-stack.github.io",
-      "sequence": 0,
-      "modified": "2026-10-19T23:57:08.631912+00:00"
     },
     "39cfd129a73f3cc766b0a631@wbb.asiacook4-stack.github.io": {
       "source_ids": [
@@ -8085,76 +8055,149 @@
       "uid": "1f19712dd854b0d8eb817676@wbb.asiacook4-stack.github.io",
       "sequence": 0,
       "modified": "2026-10-19T23:57:08.631912+00:00"
+    },
+    "4b96190600bdc462ad06e48f@wbb.asiacook4-stack.github.io": {
+      "source_ids": [
+        "UConn:25767"
+      ],
+      "teams": [
+        "UConn",
+        "Army"
+      ],
+      "date": "2026-10-25",
+      "start": "2026-10-25T20:00:00+00:00",
+      "location": "Storrs, Conn.",
+      "network": "The Wax/UConn+",
+      "watch": [
+        {
+          "label": "The Wax/UConn+",
+          "url": "https://uconnhuskies.com/showcase?Live=7463"
+        }
+      ],
+      "exhibition": true,
+      "status": "GAMECOMPLETE",
+      "venue": "H",
+      "note": "",
+      "sources": [
+        "https://uconnhuskies.com/sports/womens-basketball/schedule/"
+      ],
+      "coverage": "Full team schedule",
+      "uid": "4b96190600bdc462ad06e48f@wbb.asiacook4-stack.github.io",
+      "sequence": 3,
+      "modified": "2026-10-26T19:09:03.910774+00:00"
     }
   },
   "pending": {
-    "beaaa44e8386c4b087b317cc@wbb.asiacook4-stack.github.io": {
-      "hash": "5716680d72b7d8d7bedbb9f16e42ad31b37beb71c51d78fb10b18b2f948761b2",
-      "first_seen": "2026-11-28T08:03:30.985340+00:00",
+    "bd7c9b4ffe0427f644e16b93@wbb.asiacook4-stack.github.io": {
+      "hash": "296e8fb4dbba60af641a1aa992c9f5aaf6107cc8864536dcf31c4cb1253e8b39",
+      "first_seen": "2026-11-28T20:18:39.650147+00:00",
       "candidate": {
         "source_ids": [
-          "UConn:25605",
-          "Duke:25745"
+          "USC:35544"
         ],
         "teams": [
-          "UConn",
-          "Duke"
+          "USC",
+          "Saint Joseph's"
         ],
-        "date": "2026-11-28",
-        "start": "2026-11-29T00:00:00+00:00",
-        "location": "Boston, Mass.",
-        "network": "FOX",
+        "date": "2026-11-27",
+        "start": "2026-11-27T18:30:00+00:00",
+        "location": "Nassau, Bahamas",
+        "network": "bdG Sports Live",
         "watch": [
           {
-            "label": "FOX",
-            "url": "https://www.fox.com/detail/event/EVT-641289e3cf3398ed9046aa40ff34c9e6/women-s-college-basketball-big-east-women-s-duke-vs-uconn"
+            "label": "bdG Sports Live",
+            "url": "https://www.bdgsportslive.com/usc-vs-saint-josephs-baha-mar-hoops/"
           }
         ],
         "exhibition": false,
-        "status": "PREGAME",
+        "status": "GAMECOMPLETE",
         "venue": "N",
-        "note": "",
+        "note": "Baha Mar Hoops Nassau Championship",
         "sources": [
-          "https://uconnhuskies.com/sports/womens-basketball/schedule/",
-          "https://goduke.com/sports/womens-basketball/schedule"
+          "https://usctrojans.com/sports/wbball/schedule"
         ],
         "coverage": "Full team schedule",
-        "uid": "beaaa44e8386c4b087b317cc@wbb.asiacook4-stack.github.io",
-        "sequence": 1,
-        "modified": "2026-11-24T10:04:57.365410+00:00"
+        "uid": "bd7c9b4ffe0427f644e16b93@wbb.asiacook4-stack.github.io",
+        "sequence": 3,
+        "modified": "2026-11-28T08:03:30.985340+00:00"
       }
     },
-    "b7e94deae9037f2dfc2e601c@wbb.asiacook4-stack.github.io": {
-      "hash": "4366bd807f4f47406c5b0538310163cdf8a9426a823d6f572d4dd9923903273d",
-      "first_seen": "2026-11-28T08:03:30.985340+00:00",
+    "71e0bbeb02dbc57f94f8a78c@wbb.asiacook4-stack.github.io": {
+      "hash": "8fb4e81f225dcee034366a8b054c2f0fae6c32c1c8ac471e657269e73f6ba51f",
+      "first_seen": "2026-11-28T20:18:39.650147+00:00",
       "candidate": {
         "source_ids": [
-          "LSU:20829"
+          "Texas:23181"
         ],
         "teams": [
-          "LSU",
-          "Villanova"
+          "Texas",
+          "Southeast Missouri State"
         ],
-        "date": "2026-11-27",
-        "start": "2026-11-27T21:30:00+00:00",
-        "location": "Fort Myers, Fla. (Suncoast Credit Union Arena)",
-        "network": "",
-        "watch": [],
+        "date": "2026-11-29",
+        "start": "2026-11-29T20:00:00+00:00",
+        "location": "Cape Girardeau, Mo.",
+        "network": "ESPN+",
+        "watch": [
+          {
+            "label": "ESPN+",
+            "url": "https://www.espn.com/watch/player/_/id/1c2770cf-f6a8-436e-9257-9d5a22153f40"
+          }
+        ],
         "exhibition": false,
-        "status": "completed",
-        "venue": "neutral",
-        "note": "Fort Myers Tip-Off",
+        "status": "SCHEDULED",
+        "venue": "A",
+        "note": "",
         "sources": [
-          "https://lsusports.net/sports/wbball/schedule/"
+          "https://texaslonghorns.com/sports/womens-basketball/schedule"
         ],
         "coverage": "Full team schedule",
-        "uid": "b7e94deae9037f2dfc2e601c@wbb.asiacook4-stack.github.io",
+        "uid": "71e0bbeb02dbc57f94f8a78c@wbb.asiacook4-stack.github.io",
+        "sequence": 0,
+        "modified": "2026-10-19T23:57:08.631912+00:00"
+      }
+    },
+    "4137d8ef0f6c3e8920241dbc@wbb.asiacook4-stack.github.io": {
+      "hash": "e6f827903207cab93ec866680b1a2d36ddc79d0ea1fa3a7818025388e12bbc27",
+      "first_seen": "2026-11-28T20:18:39.650147+00:00",
+      "candidate": {
+        "source_ids": [
+          "Notre Dame:20156",
+          "Vanderbilt:10833"
+        ],
+        "teams": [
+          "Notre Dame",
+          "Vanderbilt"
+        ],
+        "date": "2026-12-03",
+        "start": "2026-12-04T02:00:00+00:00",
+        "location": "Nashville, TN",
+        "network": "ESPN",
+        "watch": [
+          {
+            "label": "ESPN",
+            "url": "https://www.espn.com/watch/"
+          },
+          {
+            "label": "ESPN",
+            "url": "https://www.espn.com/watch/player/_/id/b88dbec3-fffa-4103-9b38-3ca7996659a6"
+          }
+        ],
+        "exhibition": false,
+        "status": "as_scheduled",
+        "venue": "away",
+        "note": "2026 SEC/ACC Challenge",
+        "sources": [
+          "https://fightingirish.com/sports/wbball/schedule/",
+          "https://vucommodores.com/sports/wbball/schedule"
+        ],
+        "coverage": "Full team schedule",
+        "uid": "4137d8ef0f6c3e8920241dbc@wbb.asiacook4-stack.github.io",
         "sequence": 0,
         "modified": "2026-10-19T23:57:08.631912+00:00"
       }
     }
   },
-  "updated": "2026-11-28T08:03:30.985340+00:00",
+  "updated": "2026-11-28T20:18:39.650147+00:00",
   "missing_retained": [
     "1f19712dd854b0d8eb817676@wbb.asiacook4-stack.github.io",
     "39cfd129a73f3cc766b0a631@wbb.asiacook4-stack.github.io",
