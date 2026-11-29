@@ -2806,7 +2806,7 @@
         }
       ],
       "exhibition": false,
-      "status": "FULLTIME",
+      "status": "GAMECOMPLETE",
       "venue": "N",
       "note": "Baha Mar Hoops Nassau Championship",
       "sources": [
@@ -2814,8 +2814,8 @@
       ],
       "coverage": "Full team schedule",
       "uid": "bd7c9b4ffe0427f644e16b93@wbb.asiacook4-stack.github.io",
-      "sequence": 3,
-      "modified": "2026-11-28T08:03:30.985340+00:00"
+      "sequence": 4,
+      "modified": "2026-11-29T07:41:42.492498+00:00"
     },
     "030f7ed3e5bec525932742d3@wbb.asiacook4-stack.github.io": {
       "source_ids": [
@@ -5528,7 +5528,7 @@
         },
         {
           "label": "ESPN",
-          "url": "https://www.espn.com/watch/schedule"
+          "url": "https://www.espn.com/watch/player/_/id/b88dbec3-fffa-4103-9b38-3ca7996659a6"
         }
       ],
       "exhibition": false,
@@ -5541,8 +5541,8 @@
       ],
       "coverage": "Full team schedule",
       "uid": "4137d8ef0f6c3e8920241dbc@wbb.asiacook4-stack.github.io",
-      "sequence": 0,
-      "modified": "2026-10-19T23:57:08.631912+00:00"
+      "sequence": 1,
+      "modified": "2026-11-29T07:41:42.492498+00:00"
     },
     "7ecc60be55b10c598587d5d9@wbb.asiacook4-stack.github.io": {
       "source_ids": [
@@ -7921,6 +7921,86 @@
       "sequence": 2,
       "modified": "2026-11-16T09:08:45.046215+00:00"
     },
+    "4b96190600bdc462ad06e48f@wbb.asiacook4-stack.github.io": {
+      "source_ids": [
+        "UConn:25767"
+      ],
+      "teams": [
+        "UConn",
+        "Army"
+      ],
+      "date": "2026-10-25",
+      "start": "2026-10-25T20:00:00+00:00",
+      "location": "Storrs, Conn.",
+      "network": "The Wax/UConn+",
+      "watch": [
+        {
+          "label": "The Wax/UConn+",
+          "url": "https://uconnhuskies.com/showcase?Live=7463"
+        }
+      ],
+      "exhibition": true,
+      "status": "GAMECOMPLETE",
+      "venue": "H",
+      "note": "",
+      "sources": [
+        "https://uconnhuskies.com/sports/womens-basketball/schedule/"
+      ],
+      "coverage": "Full team schedule",
+      "uid": "4b96190600bdc462ad06e48f@wbb.asiacook4-stack.github.io",
+      "sequence": 3,
+      "modified": "2026-10-26T19:09:03.910774+00:00"
+    },
+    "f11233de41c0eaec071e5540@wbb.asiacook4-stack.github.io": {
+      "source_ids": [
+        "NC State:24744"
+      ],
+      "teams": [
+        "NC State",
+        "Kentucky"
+      ],
+      "date": "2026-11-08",
+      "start": "2026-11-08T20:00:00+00:00",
+      "location": "Charlotte, N.C.",
+      "network": "ESPN2",
+      "watch": [],
+      "exhibition": false,
+      "status": "SCHEDULED",
+      "venue": "N",
+      "note": "Ally Tipoff",
+      "sources": [
+        "https://gopack.com/sports/womens-basketball/schedule"
+      ],
+      "coverage": "National spotlight",
+      "uid": "f11233de41c0eaec071e5540@wbb.asiacook4-stack.github.io",
+      "sequence": 0,
+      "modified": "2026-10-19T23:57:08.631912+00:00"
+    },
+    "1f19712dd854b0d8eb817676@wbb.asiacook4-stack.github.io": {
+      "source_ids": [
+        "Duke:25740"
+      ],
+      "teams": [
+        "Duke",
+        "North Texas"
+      ],
+      "date": "2026-11-08",
+      "start": "2026-11-08T19:00:00+00:00",
+      "location": "San Antonio, Texas",
+      "network": "ESPNU",
+      "watch": [],
+      "exhibition": false,
+      "status": "SCHEDULED",
+      "venue": "N",
+      "note": "The Foundry Classic",
+      "sources": [
+        "https://goduke.com/sports/womens-basketball/schedule"
+      ],
+      "coverage": "Full team schedule",
+      "uid": "1f19712dd854b0d8eb817676@wbb.asiacook4-stack.github.io",
+      "sequence": 0,
+      "modified": "2026-10-19T23:57:08.631912+00:00"
+    },
     "e1a44de6bcda028f2e7d8394@wbb.asiacook4-stack.github.io": {
       "source_ids": [
         "South Carolina:Albany-home"
@@ -8005,126 +8085,77 @@
       "uid": "39cfd129a73f3cc766b0a631@wbb.asiacook4-stack.github.io",
       "sequence": 3,
       "modified": "2026-10-25T18:54:50.867818+00:00"
-    },
-    "f11233de41c0eaec071e5540@wbb.asiacook4-stack.github.io": {
-      "source_ids": [
-        "NC State:24744"
-      ],
-      "teams": [
-        "NC State",
-        "Kentucky"
-      ],
-      "date": "2026-11-08",
-      "start": "2026-11-08T20:00:00+00:00",
-      "location": "Charlotte, N.C.",
-      "network": "ESPN2",
-      "watch": [],
-      "exhibition": false,
-      "status": "SCHEDULED",
-      "venue": "N",
-      "note": "Ally Tipoff",
-      "sources": [
-        "https://gopack.com/sports/womens-basketball/schedule"
-      ],
-      "coverage": "National spotlight",
-      "uid": "f11233de41c0eaec071e5540@wbb.asiacook4-stack.github.io",
-      "sequence": 0,
-      "modified": "2026-10-19T23:57:08.631912+00:00"
-    },
-    "1f19712dd854b0d8eb817676@wbb.asiacook4-stack.github.io": {
-      "source_ids": [
-        "Duke:25740"
-      ],
-      "teams": [
-        "Duke",
-        "North Texas"
-      ],
-      "date": "2026-11-08",
-      "start": "2026-11-08T19:00:00+00:00",
-      "location": "San Antonio, Texas",
-      "network": "ESPNU",
-      "watch": [],
-      "exhibition": false,
-      "status": "SCHEDULED",
-      "venue": "N",
-      "note": "The Foundry Classic",
-      "sources": [
-        "https://goduke.com/sports/womens-basketball/schedule"
-      ],
-      "coverage": "Full team schedule",
-      "uid": "1f19712dd854b0d8eb817676@wbb.asiacook4-stack.github.io",
-      "sequence": 0,
-      "modified": "2026-10-19T23:57:08.631912+00:00"
-    },
-    "4b96190600bdc462ad06e48f@wbb.asiacook4-stack.github.io": {
-      "source_ids": [
-        "UConn:25767"
-      ],
-      "teams": [
-        "UConn",
-        "Army"
-      ],
-      "date": "2026-10-25",
-      "start": "2026-10-25T20:00:00+00:00",
-      "location": "Storrs, Conn.",
-      "network": "The Wax/UConn+",
-      "watch": [
-        {
-          "label": "The Wax/UConn+",
-          "url": "https://uconnhuskies.com/showcase?Live=7463"
-        }
-      ],
-      "exhibition": true,
-      "status": "GAMECOMPLETE",
-      "venue": "H",
-      "note": "",
-      "sources": [
-        "https://uconnhuskies.com/sports/womens-basketball/schedule/"
-      ],
-      "coverage": "Full team schedule",
-      "uid": "4b96190600bdc462ad06e48f@wbb.asiacook4-stack.github.io",
-      "sequence": 3,
-      "modified": "2026-10-26T19:09:03.910774+00:00"
     }
   },
   "pending": {
-    "bd7c9b4ffe0427f644e16b93@wbb.asiacook4-stack.github.io": {
-      "hash": "296e8fb4dbba60af641a1aa992c9f5aaf6107cc8864536dcf31c4cb1253e8b39",
-      "first_seen": "2026-11-28T20:18:39.650147+00:00",
+    "beaaa44e8386c4b087b317cc@wbb.asiacook4-stack.github.io": {
+      "hash": "2fb930d8cb37c1a9dadaa8bc187885d0cd49a109052c3095b6f6c53b2c1a070f",
+      "first_seen": "2026-11-29T07:41:42.492498+00:00",
       "candidate": {
         "source_ids": [
-          "USC:35544"
+          "UConn:25605",
+          "Duke:25745"
         ],
         "teams": [
-          "USC",
-          "Saint Joseph's"
+          "UConn",
+          "Duke"
         ],
-        "date": "2026-11-27",
-        "start": "2026-11-27T18:30:00+00:00",
-        "location": "Nassau, Bahamas",
-        "network": "bdG Sports Live",
+        "date": "2026-11-28",
+        "start": "2026-11-29T00:00:00+00:00",
+        "location": "Boston, Mass.",
+        "network": "FOX",
         "watch": [
           {
-            "label": "bdG Sports Live",
-            "url": "https://www.bdgsportslive.com/usc-vs-saint-josephs-baha-mar-hoops/"
+            "label": "FOX",
+            "url": "https://www.fox.com/detail/event/EVT-641289e3cf3398ed9046aa40ff34c9e6/women-s-college-basketball-big-east-women-s-duke-vs-uconn"
           }
         ],
         "exhibition": false,
-        "status": "GAMECOMPLETE",
+        "status": "FULLTIME",
         "venue": "N",
-        "note": "Baha Mar Hoops Nassau Championship",
+        "note": "",
         "sources": [
-          "https://usctrojans.com/sports/wbball/schedule"
+          "https://uconnhuskies.com/sports/womens-basketball/schedule/",
+          "https://goduke.com/sports/womens-basketball/schedule"
         ],
         "coverage": "Full team schedule",
-        "uid": "bd7c9b4ffe0427f644e16b93@wbb.asiacook4-stack.github.io",
-        "sequence": 3,
-        "modified": "2026-11-28T08:03:30.985340+00:00"
+        "uid": "beaaa44e8386c4b087b317cc@wbb.asiacook4-stack.github.io",
+        "sequence": 2,
+        "modified": "2026-11-28T20:18:39.650147+00:00"
+      }
+    },
+    "2c9c140c4902ad89b92dfa1c@wbb.asiacook4-stack.github.io": {
+      "hash": "37e41fdc92c45955c6ac9f87889398b9e1660b83822333fe4071972e2fc01d0a",
+      "first_seen": "2026-11-29T07:41:42.492498+00:00",
+      "candidate": {
+        "source_ids": [
+          "LSU:20830"
+        ],
+        "teams": [
+          "LSU",
+          "NC State"
+        ],
+        "date": "2026-11-28",
+        "start": "2026-11-28T21:30:00+00:00",
+        "location": "Fort Myers, Fla. (Suncoast Credit Union Arena)",
+        "network": "",
+        "watch": [],
+        "exhibition": false,
+        "status": "completed",
+        "venue": "neutral",
+        "note": "Fort Myers Tip-Off",
+        "sources": [
+          "https://lsusports.net/sports/wbball/schedule/"
+        ],
+        "coverage": "Full team schedule",
+        "uid": "2c9c140c4902ad89b92dfa1c@wbb.asiacook4-stack.github.io",
+        "sequence": 2,
+        "modified": "2026-11-24T10:04:57.365410+00:00"
       }
     },
     "71e0bbeb02dbc57f94f8a78c@wbb.asiacook4-stack.github.io": {
-      "hash": "8fb4e81f225dcee034366a8b054c2f0fae6c32c1c8ac471e657269e73f6ba51f",
-      "first_seen": "2026-11-28T20:18:39.650147+00:00",
+      "hash": "03519b01798b43f330be6a690edefa7b0329c8eea97da0424cfff9c1131ccadc",
+      "first_seen": "2026-11-29T07:41:42.492498+00:00",
       "candidate": {
         "source_ids": [
           "Texas:23181"
@@ -8144,7 +8175,7 @@
           }
         ],
         "exhibition": false,
-        "status": "SCHEDULED",
+        "status": "PREGAME",
         "venue": "A",
         "note": "",
         "sources": [
@@ -8155,49 +8186,9 @@
         "sequence": 0,
         "modified": "2026-10-19T23:57:08.631912+00:00"
       }
-    },
-    "4137d8ef0f6c3e8920241dbc@wbb.asiacook4-stack.github.io": {
-      "hash": "e6f827903207cab93ec866680b1a2d36ddc79d0ea1fa3a7818025388e12bbc27",
-      "first_seen": "2026-11-28T20:18:39.650147+00:00",
-      "candidate": {
-        "source_ids": [
-          "Notre Dame:20156",
-          "Vanderbilt:10833"
-        ],
-        "teams": [
-          "Notre Dame",
-          "Vanderbilt"
-        ],
-        "date": "2026-12-03",
-        "start": "2026-12-04T02:00:00+00:00",
-        "location": "Nashville, TN",
-        "network": "ESPN",
-        "watch": [
-          {
-            "label": "ESPN",
-            "url": "https://www.espn.com/watch/"
-          },
-          {
-            "label": "ESPN",
-            "url": "https://www.espn.com/watch/player/_/id/b88dbec3-fffa-4103-9b38-3ca7996659a6"
-          }
-        ],
-        "exhibition": false,
-        "status": "as_scheduled",
-        "venue": "away",
-        "note": "2026 SEC/ACC Challenge",
-        "sources": [
-          "https://fightingirish.com/sports/wbball/schedule/",
-          "https://vucommodores.com/sports/wbball/schedule"
-        ],
-        "coverage": "Full team schedule",
-        "uid": "4137d8ef0f6c3e8920241dbc@wbb.asiacook4-stack.github.io",
-        "sequence": 0,
-        "modified": "2026-10-19T23:57:08.631912+00:00"
-      }
     }
   },
-  "updated": "2026-11-28T20:18:39.650147+00:00",
+  "updated": "2026-11-29T07:41:42.492498+00:00",
   "missing_retained": [
     "1f19712dd854b0d8eb817676@wbb.asiacook4-stack.github.io",
     "39cfd129a73f3cc766b0a631@wbb.asiacook4-stack.github.io",

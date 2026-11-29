@@ -1463,9 +1463,9 @@ BEGIN:VEVENT
 SUMMARY:USC vs Saint Joseph's
 DTSTART;TZID=America/Los_Angeles:20261127T103000
 DTEND;TZID=America/Los_Angeles:20261127T124500
-DTSTAMP:20261128T080330Z
+DTSTAMP:20261129T074142Z
 UID:bd7c9b4ffe0427f644e16b93@wbb.asiacook4-stack.github.io
-SEQUENCE:3
+SEQUENCE:4
 DESCRIPTION:Network: bdG Sports Live\n\nStreaming: BDG Live — separate e
  vent platform\; confirm price and access on the official listing.\n\nTipof
  f (Pacific): Fri Nov 27\, 2026 10:30 AM PST\n\nEnd time is an estimate (2h
@@ -1474,7 +1474,7 @@ DESCRIPTION:Network: bdG Sports Live\n\nStreaming: BDG Live — separate e
  k check: reachable\; playback requires the appropriate login\n\nOfficial s
  chedule: https://usctrojans.com/sports/wbball/schedule\n\nBaha Mar Hoops N
  assau Championship
-LAST-MODIFIED:20261128T080330Z
+LAST-MODIFIED:20261129T074142Z
 LOCATION:Nassau\, Bahamas
 TRANSP:TRANSPARENT
 URL:https://www.bdgsportslive.com/usc-vs-saint-josephs-baha-mar-hoops/
@@ -1668,23 +1668,24 @@ BEGIN:VEVENT
 SUMMARY:Notre Dame vs Vanderbilt
 DTSTART;TZID=America/Los_Angeles:20261203T180000
 DTEND;TZID=America/Los_Angeles:20261203T201500
-DTSTAMP:20261019T235708Z
+DTSTAMP:20261129T074142Z
 UID:4137d8ef0f6c3e8920241dbc@wbb.asiacook4-stack.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Network: ESPN\n\nStreaming: ESPN app — included with your ES
  PN Unlimited (ESPN+\, SECN+ and ACCNX included).\n\nTipoff (Pacific): Thu 
- Dec 03\, 2026 06:00 PM PST\n\nEnd time is an estimate (2h 15m).\n\nService
-  / channel page (not a game deep link) — ESPN: https://www.espn.com/watc
- h/\nLink check: reachable\; playback requires the appropriate login\n\nSer
- vice / channel page (not a game deep link) — ESPN: https://www.espn.com/
- watch/schedule\nLink check: reachable\; playback requires the appropriate 
- login\n\nOfficial schedule: https://fightingirish.com/sports/wbball/schedu
- le/\n\nOfficial schedule: https://vucommodores.com/sports/wbball/schedule\
- n\n2026 SEC/ACC Challenge
-LAST-MODIFIED:20261019T235708Z
+ Dec 03\, 2026 06:00 PM PST\n\nEnd time is an estimate (2h 15m).\n\nGame li
+ nk — ESPN: https://www.espn.com/watch/player/_/id/b88dbec3-fffa-4103-9b3
+ 8-3ca7996659a6\nLink check: reachable\; playback requires the appropriate 
+ login\n\nService / channel page (not a game deep link) — ESPN: https://w
+ ww.espn.com/watch/\nLink check: reachable\; playback requires the appropri
+ ate login\n\nOfficial schedule: https://fightingirish.com/sports/wbball/sc
+ hedule/\n\nOfficial schedule: https://vucommodores.com/sports/wbball/sched
+ ule\n\n2026 SEC/ACC Challenge
+LAST-MODIFIED:20261129T074142Z
 LOCATION:Nashville\, TN
 TRANSP:TRANSPARENT
-URL:https://www.espn.com/watch/
+URL:https://www.espn.com/watch/player/_/id/b88dbec3-fffa-4103-9b38-3ca7996
+ 659a6
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:South Carolina vs Duke
