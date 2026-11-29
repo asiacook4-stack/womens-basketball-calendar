@@ -1483,16 +1483,16 @@ BEGIN:VEVENT
 SUMMARY:LSU vs NC State
 DTSTART;TZID=America/Los_Angeles:20261128T133000
 DTEND;TZID=America/Los_Angeles:20261128T154500
-DTSTAMP:20261124T100457Z
+DTSTAMP:20261129T204114Z
 UID:2c9c140c4902ad89b92dfa1c@wbb.asiacook4-stack.github.io
-SEQUENCE:2
+SEQUENCE:3
 DESCRIPTION:Network: TBA — not yet announced\n\nStreaming: Streaming acc
  ess not confirmed\; see official schedule. Your ESPN Unlimited and Peacock
   subscriptions do not cover every network.\n\nTipoff (Pacific): Sat Nov 28
  \, 2026 01:30 PM PST\n\nEnd time is an estimate (2h 15m).\n\nWatch URL TBA
   — no official streaming link has been published.\n\nOfficial schedule: 
  https://lsusports.net/sports/wbball/schedule/\n\nFort Myers Tip-Off
-LAST-MODIFIED:20261124T100457Z
+LAST-MODIFIED:20261129T204114Z
 LOCATION:Fort Myers\, Fla. (Suncoast Credit Union Arena)
 TRANSP:TRANSPARENT
 URL:https://lsusports.net/sports/wbball/schedule/
