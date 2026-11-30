@@ -120,7 +120,7 @@
         }
       ],
       "exhibition": false,
-      "status": "PREGAME",
+      "status": "GAMECOMPLETE",
       "venue": "N",
       "note": "",
       "sources": [
@@ -129,8 +129,8 @@
       ],
       "coverage": "Full team schedule",
       "uid": "beaaa44e8386c4b087b317cc@wbb.asiacook4-stack.github.io",
-      "sequence": 2,
-      "modified": "2026-11-28T20:18:39.650147+00:00"
+      "sequence": 3,
+      "modified": "2026-11-30T08:42:07.965024+00:00"
     },
     "02602fb5f0890dee973ce571@wbb.asiacook4-stack.github.io": {
       "source_ids": [
@@ -1571,7 +1571,12 @@
       "start": "2026-12-17T00:00:00+00:00",
       "location": "Columbia, SC",
       "network": "SEC Network+",
-      "watch": [],
+      "watch": [
+        {
+          "label": "SEC Network+",
+          "url": "https://www.espn.com/watch/player/_/id/584c30fc-e124-4112-856e-a134c539bc29"
+        }
+      ],
       "exhibition": false,
       "status": "",
       "venue": "",
@@ -1581,8 +1586,8 @@
       ],
       "coverage": "Full team schedule",
       "uid": "b2aa2550320a5d09517bd695@wbb.asiacook4-stack.github.io",
-      "sequence": 0,
-      "modified": "2026-10-24T07:04:19.427092+00:00"
+      "sequence": 1,
+      "modified": "2026-11-30T08:42:07.965024+00:00"
     },
     "a05a16bffffd31be8f892187@wbb.asiacook4-stack.github.io": {
       "source_ids": [
@@ -2837,7 +2842,7 @@
         }
       ],
       "exhibition": false,
-      "status": "SCHEDULED",
+      "status": "POSTGAME",
       "venue": "N",
       "note": "Baha Mar Hoops Nassau Championship",
       "sources": [
@@ -2846,8 +2851,8 @@
       ],
       "coverage": "Full team schedule",
       "uid": "030f7ed3e5bec525932742d3@wbb.asiacook4-stack.github.io",
-      "sequence": 2,
-      "modified": "2026-11-24T22:35:39.551640+00:00"
+      "sequence": 3,
+      "modified": "2026-11-30T08:42:07.965024+00:00"
     },
     "94b7d5f5be7e6a160d3e6ff4@wbb.asiacook4-stack.github.io": {
       "source_ids": [
@@ -7921,28 +7926,83 @@
       "sequence": 2,
       "modified": "2026-11-16T09:08:45.046215+00:00"
     },
-    "1f19712dd854b0d8eb817676@wbb.asiacook4-stack.github.io": {
+    "f11233de41c0eaec071e5540@wbb.asiacook4-stack.github.io": {
       "source_ids": [
-        "Duke:25740"
+        "NC State:24744"
       ],
       "teams": [
-        "Duke",
-        "North Texas"
+        "NC State",
+        "Kentucky"
       ],
       "date": "2026-11-08",
-      "start": "2026-11-08T19:00:00+00:00",
-      "location": "San Antonio, Texas",
-      "network": "ESPNU",
+      "start": "2026-11-08T20:00:00+00:00",
+      "location": "Charlotte, N.C.",
+      "network": "ESPN2",
       "watch": [],
       "exhibition": false,
       "status": "SCHEDULED",
       "venue": "N",
-      "note": "The Foundry Classic",
+      "note": "Ally Tipoff",
       "sources": [
-        "https://goduke.com/sports/womens-basketball/schedule"
+        "https://gopack.com/sports/womens-basketball/schedule"
+      ],
+      "coverage": "National spotlight",
+      "uid": "f11233de41c0eaec071e5540@wbb.asiacook4-stack.github.io",
+      "sequence": 0,
+      "modified": "2026-10-19T23:57:08.631912+00:00"
+    },
+    "6d1c826f4c47a333e29c47c3@wbb.asiacook4-stack.github.io": {
+      "source_ids": [
+        "UConn:25600"
+      ],
+      "teams": [
+        "UConn",
+        "Syracuse"
+      ],
+      "date": "2026-10-12",
+      "start": "2026-10-12T22:30:00+00:00",
+      "location": "Uncasville, Conn.",
+      "network": "NBC Sports Boston/UConn+",
+      "watch": [
+        {
+          "label": "NBC Sports Boston/UConn+",
+          "url": "https://uconnhuskies.com/showcase?Live=7413"
+        }
+      ],
+      "exhibition": true,
+      "status": "GAMECOMPLETE",
+      "venue": "N",
+      "note": "Hall of Fame Series Exhibition",
+      "sources": [
+        "https://uconnhuskies.com/sports/womens-basketball/schedule/"
       ],
       "coverage": "Full team schedule",
-      "uid": "1f19712dd854b0d8eb817676@wbb.asiacook4-stack.github.io",
+      "uid": "6d1c826f4c47a333e29c47c3@wbb.asiacook4-stack.github.io",
+      "sequence": 1,
+      "modified": "2026-10-22T01:03:42.762423+00:00"
+    },
+    "e1a44de6bcda028f2e7d8394@wbb.asiacook4-stack.github.io": {
+      "source_ids": [
+        "South Carolina:Albany-home"
+      ],
+      "teams": [
+        "South Carolina",
+        "Albany"
+      ],
+      "date": "2026-12-16",
+      "start": "2026-12-17T00:00:00+00:00",
+      "location": "Columbia, SC",
+      "network": "SEC Network+",
+      "watch": [],
+      "exhibition": false,
+      "status": "",
+      "venue": "",
+      "note": "",
+      "sources": [
+        "https://gamecocksonline.com/sports/wbball/schedule/"
+      ],
+      "coverage": "Full team schedule",
+      "uid": "e1a44de6bcda028f2e7d8394@wbb.asiacook4-stack.github.io",
       "sequence": 0,
       "modified": "2026-10-19T23:57:08.631912+00:00"
     },
@@ -8006,197 +8066,65 @@
       "sequence": 3,
       "modified": "2026-10-26T19:09:03.910774+00:00"
     },
-    "6d1c826f4c47a333e29c47c3@wbb.asiacook4-stack.github.io": {
+    "1f19712dd854b0d8eb817676@wbb.asiacook4-stack.github.io": {
       "source_ids": [
-        "UConn:25600"
+        "Duke:25740"
       ],
       "teams": [
-        "UConn",
-        "Syracuse"
-      ],
-      "date": "2026-10-12",
-      "start": "2026-10-12T22:30:00+00:00",
-      "location": "Uncasville, Conn.",
-      "network": "NBC Sports Boston/UConn+",
-      "watch": [
-        {
-          "label": "NBC Sports Boston/UConn+",
-          "url": "https://uconnhuskies.com/showcase?Live=7413"
-        }
-      ],
-      "exhibition": true,
-      "status": "GAMECOMPLETE",
-      "venue": "N",
-      "note": "Hall of Fame Series Exhibition",
-      "sources": [
-        "https://uconnhuskies.com/sports/womens-basketball/schedule/"
-      ],
-      "coverage": "Full team schedule",
-      "uid": "6d1c826f4c47a333e29c47c3@wbb.asiacook4-stack.github.io",
-      "sequence": 1,
-      "modified": "2026-10-22T01:03:42.762423+00:00"
-    },
-    "f11233de41c0eaec071e5540@wbb.asiacook4-stack.github.io": {
-      "source_ids": [
-        "NC State:24744"
-      ],
-      "teams": [
-        "NC State",
-        "Kentucky"
+        "Duke",
+        "North Texas"
       ],
       "date": "2026-11-08",
-      "start": "2026-11-08T20:00:00+00:00",
-      "location": "Charlotte, N.C.",
-      "network": "ESPN2",
+      "start": "2026-11-08T19:00:00+00:00",
+      "location": "San Antonio, Texas",
+      "network": "ESPNU",
       "watch": [],
       "exhibition": false,
       "status": "SCHEDULED",
       "venue": "N",
-      "note": "Ally Tipoff",
+      "note": "The Foundry Classic",
       "sources": [
-        "https://gopack.com/sports/womens-basketball/schedule"
-      ],
-      "coverage": "National spotlight",
-      "uid": "f11233de41c0eaec071e5540@wbb.asiacook4-stack.github.io",
-      "sequence": 0,
-      "modified": "2026-10-19T23:57:08.631912+00:00"
-    },
-    "e1a44de6bcda028f2e7d8394@wbb.asiacook4-stack.github.io": {
-      "source_ids": [
-        "South Carolina:Albany-home"
-      ],
-      "teams": [
-        "South Carolina",
-        "Albany"
-      ],
-      "date": "2026-12-16",
-      "start": "2026-12-17T00:00:00+00:00",
-      "location": "Columbia, SC",
-      "network": "SEC Network+",
-      "watch": [],
-      "exhibition": false,
-      "status": "",
-      "venue": "",
-      "note": "",
-      "sources": [
-        "https://gamecocksonline.com/sports/wbball/schedule/"
+        "https://goduke.com/sports/womens-basketball/schedule"
       ],
       "coverage": "Full team schedule",
-      "uid": "e1a44de6bcda028f2e7d8394@wbb.asiacook4-stack.github.io",
+      "uid": "1f19712dd854b0d8eb817676@wbb.asiacook4-stack.github.io",
       "sequence": 0,
       "modified": "2026-10-19T23:57:08.631912+00:00"
     }
   },
   "pending": {
-    "beaaa44e8386c4b087b317cc@wbb.asiacook4-stack.github.io": {
-      "hash": "7a2945de4796f07b39def5722658bc03ec672daeb028db443bac58ca0d0843a1",
-      "first_seen": "2026-11-29T20:41:14.649791+00:00",
+    "63f7359bc8dc4bd70ce225e7@wbb.asiacook4-stack.github.io": {
+      "hash": "687e806431e944f57f153f49d778efa099e4772643fc64ec94d602b1bba4a02a",
+      "first_seen": "2026-11-30T08:42:07.965024+00:00",
       "candidate": {
         "source_ids": [
-          "UConn:25605",
-          "Duke:25745"
+          "UCLA:19180"
         ],
         "teams": [
-          "UConn",
-          "Duke"
-        ],
-        "date": "2026-11-28",
-        "start": "2026-11-29T00:00:00+00:00",
-        "location": "Boston, Mass.",
-        "network": "FOX",
-        "watch": [
-          {
-            "label": "FOX",
-            "url": "https://www.fox.com/detail/event/EVT-641289e3cf3398ed9046aa40ff34c9e6/women-s-college-basketball-big-east-women-s-duke-vs-uconn"
-          }
-        ],
-        "exhibition": false,
-        "status": "GAMECOMPLETE",
-        "venue": "N",
-        "note": "",
-        "sources": [
-          "https://uconnhuskies.com/sports/womens-basketball/schedule/",
-          "https://goduke.com/sports/womens-basketball/schedule"
-        ],
-        "coverage": "Full team schedule",
-        "uid": "beaaa44e8386c4b087b317cc@wbb.asiacook4-stack.github.io",
-        "sequence": 2,
-        "modified": "2026-11-28T20:18:39.650147+00:00"
-      }
-    },
-    "b2aa2550320a5d09517bd695@wbb.asiacook4-stack.github.io": {
-      "hash": "047db6a70a98caced45c9363fc8960be544b6ab32159a2c7cf935b2f2c860cbe",
-      "first_seen": "2026-11-29T20:41:14.649791+00:00",
-      "candidate": {
-        "source_ids": [
-          "South Carolina:UAlbany-home"
-        ],
-        "teams": [
-          "South Carolina",
-          "UAlbany"
-        ],
-        "date": "2026-12-16",
-        "start": "2026-12-17T00:00:00+00:00",
-        "location": "Columbia, SC",
-        "network": "SEC Network+",
-        "watch": [
-          {
-            "label": "SEC Network+",
-            "url": "https://www.espn.com/watch/player/_/id/584c30fc-e124-4112-856e-a134c539bc29"
-          }
-        ],
-        "exhibition": false,
-        "status": "",
-        "venue": "",
-        "note": "",
-        "sources": [
-          "https://gamecocksonline.com/sports/wbball/schedule/"
-        ],
-        "coverage": "Full team schedule",
-        "uid": "b2aa2550320a5d09517bd695@wbb.asiacook4-stack.github.io",
-        "sequence": 0,
-        "modified": "2026-10-24T07:04:19.427092+00:00"
-      }
-    },
-    "030f7ed3e5bec525932742d3@wbb.asiacook4-stack.github.io": {
-      "hash": "2ad9e8a8220be185e60a515f236c9244f5f3cabac873d8847f04bd44774b0924",
-      "first_seen": "2026-11-29T20:41:14.649791+00:00",
-      "candidate": {
-        "source_ids": [
-          "USC:35545",
-          "Iowa State:18918"
-        ],
-        "teams": [
-          "USC",
-          "Iowa State"
+          "UCLA",
+          "Penn"
         ],
         "date": "2026-11-29",
-        "start": "2026-11-29T18:30:00+00:00",
-        "location": "Nassau, Bahamas",
-        "network": "bdG Sports Live / BDG Live",
-        "watch": [
-          {
-            "label": "bdG Sports Live",
-            "url": "https://www.bdgsportslive.com/iowa-state-vs-usc-baha-mar-hoops/"
-          }
-        ],
+        "start": "2026-11-29T22:00:00+00:00",
+        "location": "Los Angeles, Calif. / Pauley Pavilion presented by Wescom Financial",
+        "network": "",
+        "watch": [],
         "exhibition": false,
-        "status": "POSTGAME",
-        "venue": "N",
-        "note": "Baha Mar Hoops Nassau Championship",
+        "status": "completed",
+        "venue": "home",
+        "note": "",
         "sources": [
-          "https://usctrojans.com/sports/wbball/schedule",
-          "https://cyclones.com/sports/womens-basketball/schedule"
+          "https://uclabruins.com/sports/womens-basketball/schedule"
         ],
         "coverage": "Full team schedule",
-        "uid": "030f7ed3e5bec525932742d3@wbb.asiacook4-stack.github.io",
-        "sequence": 2,
-        "modified": "2026-11-24T22:35:39.551640+00:00"
+        "uid": "63f7359bc8dc4bd70ce225e7@wbb.asiacook4-stack.github.io",
+        "sequence": 0,
+        "modified": "2026-10-19T23:57:08.631912+00:00"
       }
     },
     "71e0bbeb02dbc57f94f8a78c@wbb.asiacook4-stack.github.io": {
-      "hash": "746530d8cdac0602579a084dec62089ab5ec89773548ab80718814b5bfe3f511",
-      "first_seen": "2026-11-29T20:41:14.649791+00:00",
+      "hash": "4f4e5a7329e5e86dc454566b1f70e7a4fc71e7495169e98ad88f42ff66ad6790",
+      "first_seen": "2026-11-30T08:42:07.965024+00:00",
       "candidate": {
         "source_ids": [
           "Texas:23181"
@@ -8216,7 +8144,7 @@
           }
         ],
         "exhibition": false,
-        "status": "LIVE",
+        "status": "FULLTIME",
         "venue": "A",
         "note": "",
         "sources": [
@@ -8229,7 +8157,7 @@
       }
     }
   },
-  "updated": "2026-11-29T20:41:14.649791+00:00",
+  "updated": "2026-11-30T08:42:07.965024+00:00",
   "missing_retained": [
     "1f19712dd854b0d8eb817676@wbb.asiacook4-stack.github.io",
     "39cfd129a73f3cc766b0a631@wbb.asiacook4-stack.github.io",

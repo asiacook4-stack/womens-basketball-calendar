@@ -1501,9 +1501,9 @@ BEGIN:VEVENT
 SUMMARY:UConn vs Duke
 DTSTART;TZID=America/Los_Angeles:20261128T160000
 DTEND;TZID=America/Los_Angeles:20261128T181500
-DTSTAMP:20261128T201839Z
+DTSTAMP:20261130T084207Z
 UID:beaaa44e8386c4b087b317cc@wbb.asiacook4-stack.github.io
-SEQUENCE:2
+SEQUENCE:3
 DESCRIPTION:Network: FOX\n\nStreaming: FOX Sports / FOX One or a qualifyin
  g TV provider — additional access required\; verify channel availability
  .\n\nTipoff (Pacific): Sat Nov 28\, 2026 04:00 PM PST\n\nEnd time is an es
@@ -1513,7 +1513,7 @@ DESCRIPTION:Network: FOX\n\nStreaming: FOX Sports / FOX One or a qualifyin
  ate login\n\nOfficial schedule: https://uconnhuskies.com/sports/womens-bas
  ketball/schedule/\n\nOfficial schedule: https://goduke.com/sports/womens-b
  asketball/schedule
-LAST-MODIFIED:20261128T201839Z
+LAST-MODIFIED:20261130T084207Z
 LOCATION:Boston\, Mass.
 TRANSP:TRANSPARENT
 URL:https://www.fox.com/detail/event/EVT-641289e3cf3398ed9046aa40ff34c9e6/
@@ -1562,9 +1562,9 @@ BEGIN:VEVENT
 SUMMARY:USC vs Iowa State
 DTSTART;TZID=America/Los_Angeles:20261129T103000
 DTEND;TZID=America/Los_Angeles:20261129T124500
-DTSTAMP:20261124T223539Z
+DTSTAMP:20261130T084207Z
 UID:030f7ed3e5bec525932742d3@wbb.asiacook4-stack.github.io
-SEQUENCE:2
+SEQUENCE:3
 DESCRIPTION:Network: bdG Sports Live / BDG Live\n\nStreaming: BDG Live —
   separate event platform\; confirm price and access on the official listin
  g.\n\nTipoff (Pacific): Sun Nov 29\, 2026 10:30 AM PST\n\nEnd time is an e
@@ -1574,7 +1574,7 @@ DESCRIPTION:Network: bdG Sports Live / BDG Live\n\nStreaming: BDG Live —
  ficial schedule: https://usctrojans.com/sports/wbball/schedule\n\nOfficial
   schedule: https://cyclones.com/sports/womens-basketball/schedule\n\nBaha 
  Mar Hoops Nassau Championship
-LAST-MODIFIED:20261124T223539Z
+LAST-MODIFIED:20261130T084207Z
 LOCATION:Nassau\, Bahamas
 TRANSP:TRANSPARENT
 URL:https://www.bdgsportslive.com/iowa-state-vs-usc-baha-mar-hoops/
@@ -2210,20 +2210,21 @@ BEGIN:VEVENT
 SUMMARY:South Carolina vs UAlbany
 DTSTART;TZID=America/Los_Angeles:20261216T160000
 DTEND;TZID=America/Los_Angeles:20261216T181500
-DTSTAMP:20261024T070419Z
+DTSTAMP:20261130T084207Z
 UID:b2aa2550320a5d09517bd695@wbb.asiacook4-stack.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Network: SEC Network+\n\nStreaming: ESPN app — included with
   your ESPN Unlimited (ESPN+\, SECN+ and ACCNX included).\n\nTipoff (Pacifi
  c): Wed Dec 16\, 2026 04:00 PM PST\n\nEnd time is an estimate (2h 15m).\n\
- nService / channel page (not a game deep link) — ESPN watch directory: h
- ttps://www.espn.com/watch/\nLink check: reachable\; playback requires the 
- appropriate login\n\nOfficial schedule: https://gamecocksonline.com/sports
- /wbball/schedule/
-LAST-MODIFIED:20261024T070419Z
+ nGame link — SEC Network+: https://www.espn.com/watch/player/_/id/584c30
+ fc-e124-4112-856e-a134c539bc29\nLink check: reachable\; playback requires 
+ the appropriate login\n\nOfficial schedule: https://gamecocksonline.com/sp
+ orts/wbball/schedule/
+LAST-MODIFIED:20261130T084207Z
 LOCATION:Columbia\, SC
 TRANSP:TRANSPARENT
-URL:https://www.espn.com/watch/
+URL:https://www.espn.com/watch/player/_/id/584c30fc-e124-4112-856e-a134c53
+ 9bc29
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Texas vs Little Rock
