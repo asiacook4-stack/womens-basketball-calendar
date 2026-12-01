@@ -1542,21 +1542,20 @@ BEGIN:VEVENT
 SUMMARY:UCLA vs Penn
 DTSTART;TZID=America/Los_Angeles:20261129T140000
 DTEND;TZID=America/Los_Angeles:20261129T161500
-DTSTAMP:20261019T235708Z
+DTSTAMP:20261201T023453Z
 UID:63f7359bc8dc4bd70ce225e7@wbb.asiacook4-stack.github.io
-SEQUENCE:0
-DESCRIPTION:Network: BIG TEN PLUS\n\nStreaming: B1G+ — separate paid sub
- scription\; not included with ESPN Unlimited or Peacock.\n\nTipoff (Pacifi
- c): Sun Nov 29\, 2026 02:00 PM PST\n\nEnd time is an estimate (2h 15m).\n\
- nService / channel page (not a game deep link) — BIG_TEN_PLUS_logo.png: 
- https://www.bigtenplus.com/\nLink check: reachable\; playback requires the
-  appropriate login\n\nOfficial schedule: https://uclabruins.com/sports/wom
- ens-basketball/schedule
-LAST-MODIFIED:20261019T235708Z
+SEQUENCE:1
+DESCRIPTION:Network: TBA — not yet announced\n\nStreaming: Streaming acc
+ ess not confirmed\; see official schedule. Your ESPN Unlimited and Peacock
+  subscriptions do not cover every network.\n\nTipoff (Pacific): Sun Nov 29
+ \, 2026 02:00 PM PST\n\nEnd time is an estimate (2h 15m).\n\nWatch URL TBA
+  — no official streaming link has been published.\n\nOfficial schedule: 
+ https://uclabruins.com/sports/womens-basketball/schedule
+LAST-MODIFIED:20261201T023453Z
 LOCATION:Los Angeles\, Calif. / Pauley Pavilion presented by Wescom Financ
  ial
 TRANSP:TRANSPARENT
-URL:https://www.bigtenplus.com/
+URL:https://uclabruins.com/sports/womens-basketball/schedule
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:USC vs Iowa State
