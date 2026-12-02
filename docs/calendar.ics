@@ -1523,20 +1523,21 @@ BEGIN:VEVENT
 SUMMARY:Texas vs Southeast Missouri State
 DTSTART;TZID=America/Los_Angeles:20261129T120000
 DTEND;TZID=America/Los_Angeles:20261129T141500
-DTSTAMP:20261019T235708Z
+DTSTAMP:20261202T030225Z
 UID:71e0bbeb02dbc57f94f8a78c@wbb.asiacook4-stack.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Network: ESPN+\n\nStreaming: ESPN app — included with your E
  SPN Unlimited (ESPN+\, SECN+ and ACCNX included).\n\nTipoff (Pacific): Sun
-  Nov 29\, 2026 12:00 PM PST\n\nEnd time is an estimate (2h 15m).\n\nServic
- e / channel page (not a game deep link) — ESPN+: https://texaslonghorns.
- com/sports/womens-basketball/Watch\nLink check: published by the official 
- team\; automated verification unavailable\, HTTP 404\n\nOfficial schedule:
-  https://texaslonghorns.com/sports/womens-basketball/schedule
-LAST-MODIFIED:20261019T235708Z
+  Nov 29\, 2026 12:00 PM PST\n\nEnd time is an estimate (2h 15m).\n\nGame l
+ ink — ESPN+: https://www.espn.com/watch/player/_/id/1c2770cf-f6a8-436e-9
+ 257-9d5a22153f40\nLink check: reachable\; playback requires the appropriat
+ e login\n\nOfficial schedule: https://texaslonghorns.com/sports/womens-bas
+ ketball/schedule
+LAST-MODIFIED:20261202T030225Z
 LOCATION:Cape Girardeau\, Mo.
 TRANSP:TRANSPARENT
-URL:https://texaslonghorns.com/sports/womens-basketball/schedule
+URL:https://www.espn.com/watch/player/_/id/1c2770cf-f6a8-436e-9257-9d5a221
+ 53f40
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:UCLA vs Penn
@@ -1561,9 +1562,9 @@ BEGIN:VEVENT
 SUMMARY:USC vs Iowa State
 DTSTART;TZID=America/Los_Angeles:20261129T103000
 DTEND;TZID=America/Los_Angeles:20261129T124500
-DTSTAMP:20261130T084207Z
+DTSTAMP:20261202T030225Z
 UID:030f7ed3e5bec525932742d3@wbb.asiacook4-stack.github.io
-SEQUENCE:3
+SEQUENCE:4
 DESCRIPTION:Network: bdG Sports Live / BDG Live\n\nStreaming: BDG Live —
   separate event platform\; confirm price and access on the official listin
  g.\n\nTipoff (Pacific): Sun Nov 29\, 2026 10:30 AM PST\n\nEnd time is an e
@@ -1573,7 +1574,7 @@ DESCRIPTION:Network: bdG Sports Live / BDG Live\n\nStreaming: BDG Live —
  ficial schedule: https://usctrojans.com/sports/wbball/schedule\n\nOfficial
   schedule: https://cyclones.com/sports/womens-basketball/schedule\n\nBaha 
  Mar Hoops Nassau Championship
-LAST-MODIFIED:20261130T084207Z
+LAST-MODIFIED:20261202T030225Z
 LOCATION:Nassau\, Bahamas
 TRANSP:TRANSPARENT
 URL:https://www.bdgsportslive.com/iowa-state-vs-usc-baha-mar-hoops/
@@ -1600,23 +1601,23 @@ URL:https://www.espn.com/watch/player/_/id/d4d43fc1-f889-404f-8cd1-b403720
  df357
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:NC State vs Ole Miss
+SUMMARY:Ole Miss vs NC State
 DTSTART;TZID=America/Los_Angeles:20261202T161500
 DTEND;TZID=America/Los_Angeles:20261202T183000
-DTSTAMP:20261024T011201Z
+DTSTAMP:20261202T030225Z
 UID:3652f4bdad1b156803b45a16@wbb.asiacook4-stack.github.io
-SEQUENCE:1
-DESCRIPTION:Network: ESPN\n\nStreaming: ESPN app — included with your ES
- PN Unlimited (ESPN+\, SECN+ and ACCNX included).\n\nTipoff (Pacific): Wed 
- Dec 02\, 2026 04:15 PM PST\n\nEnd time is an estimate (2h 15m).\n\nGame li
- nk — Official watch link: https://www.espn.com/watch/player/_/eventCalen
- darId/401913740\nLink check: reachable\; playback requires the appropriate
-  login\n\nOfficial schedule: https://gopack.com/sports/womens-basketball/s
- chedule\n\nOfficial schedule: https://olemisssports.com/sports/womens-bask
- etball/schedule\n\nNational spotlight: matchup between teams in the publis
- hed contender pool.
-LAST-MODIFIED:20261024T011201Z
-LOCATION:Oxford\, Miss
+SEQUENCE:2
+DESCRIPTION:Network: TBA — not yet announced\n\nStreaming: Streaming acc
+ ess not confirmed\; see official schedule. Your ESPN Unlimited and Peacock
+  subscriptions do not cover every network.\n\nTipoff (Pacific): Wed Dec 02
+ \, 2026 04:15 PM PST\n\nEnd time is an estimate (2h 15m).\n\nGame link —
+  Official watch link: https://www.espn.com/watch/player/_/eventCalendarId/
+ 401913740\nLink check: reachable\; playback requires the appropriate login
+ \n\nOfficial schedule: https://olemisssports.com/sports/womens-basketball/
+ schedule\n\nSEC/ACC Challenge\n\nNational spotlight: matchup between teams
+  in the published contender pool.
+LAST-MODIFIED:20261202T030225Z
+LOCATION:Oxford\, Miss.
 TRANSP:TRANSPARENT
 URL:https://www.espn.com/watch/player/_/eventCalendarId/401913740
 END:VEVENT
@@ -1769,17 +1770,17 @@ URL:https://www.peacocktv.com/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Duke vs Virginia Tech
-DTSTART;TZID=America/Los_Angeles:20261205T230000
-DTEND;TZID=America/Los_Angeles:20261206T011500
-DTSTAMP:20261019T235708Z
+DTSTART;TZID=America/Los_Angeles:20261206T110000
+DTEND;TZID=America/Los_Angeles:20261206T131500
+DTSTAMP:20261202T030225Z
 UID:d0caf10549315403f964b88f@wbb.asiacook4-stack.github.io
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Network: CW\n\nStreaming: The CW — local broadcast or qualif
  ying TV provider\; online live availability varies.\n\nTipoff (Pacific): S
- at Dec 05\, 2026 11:00 PM PST\n\nEnd time is an estimate (2h 15m).\n\nWatc
+ un Dec 06\, 2026 11:00 AM PST\n\nEnd time is an estimate (2h 15m).\n\nWatc
  h URL TBA — no official streaming link has been published.\n\nOfficial s
  chedule: https://goduke.com/sports/womens-basketball/schedule
-LAST-MODIFIED:20261019T235708Z
+LAST-MODIFIED:20261202T030225Z
 LOCATION:Durham\, N.C.
 TRANSP:TRANSPARENT
 URL:https://goduke.com/sports/womens-basketball/schedule
